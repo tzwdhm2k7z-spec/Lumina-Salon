@@ -13,7 +13,8 @@ function getServiceImage(image) {
   }
 
   if (image.startsWith("/uploads/")) {
-    return `http://localhost:5000${image}`;
+    //return `http://localhost:5000${image}`;
+      return `${import.meta.env.VITE_SERVER_URL || "http://localhost:5000"}${image}`;
   }
 
   return image.startsWith("/") ? image : `/${image}`;

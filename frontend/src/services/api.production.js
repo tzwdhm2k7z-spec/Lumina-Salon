@@ -1,0 +1,22 @@
+import axios from "axios";
+
+const API = axios.create({
+  baseURL: "https://lumina-salon-pqfj.onrender.com/api",
+  headers: {
+    "Content-Type": "application/json"
+  }
+});
+
+API.interceptors.request.use((config) => {
+  const token =
+    localStorage.getItem("token") ||
+    sessionStorage.getItem("token");
+
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
+
+  return config;
+});
+
+export default API;

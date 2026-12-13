@@ -53,7 +53,8 @@ function getPhotoUrl(photo) {
   }
 
   if (photo.startsWith('/uploads/')) {
-    return `http://localhost:5000${photo}`;
+    //return `http://localhost:5000${photo}`;
+      return `${import.meta.env.VITE_SERVER_URL || "http://localhost:5000"}${photo}`;
   }
 
   let cleanPath = photo.replace(/\\/g, '/');

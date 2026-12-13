@@ -318,7 +318,8 @@ function ManageCustomers() {
       src={
         customer.profilePicture.startsWith("http")
           ? customer.profilePicture
-          : `http://localhost:5000${customer.profilePicture}`
+          //: `http://localhost:5000${customer.profilePicture}`
+          :`${import.meta.env.VITE_SERVER_URL || "http://localhost:5000"}${customer.profilePicture}`
       }
       alt={customer.name}
       onError={(e) => {

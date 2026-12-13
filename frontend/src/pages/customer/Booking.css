@@ -1,0 +1,268 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.booking-page {
+  min-height: 100vh;
+  background: #f7f5ec;
+  color: #174f3d;
+  font-family: Arial, sans-serif;
+  padding: 35px 20px;
+}
+
+.booking-container {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #174f3d;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.back-link:hover {
+  color: #b18a50;
+}
+
+.booking-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.booking-header svg {
+  color: #b18a50;
+}
+
+.booking-header h1 {
+  font-size: 32px;
+  margin: 12px 0;
+  color: #174f3d;
+}
+
+.booking-header p {
+  color: #777;
+  font-size: 15px;
+}
+
+.booking-section {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(23, 79, 61, 0.07);
+}
+
+.booking-section h2 {
+  font-size: 21px;
+  margin: 0 0 22px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e7e9e2;
+  color: #174f3d;
+}
+
+.selected-service-card {
+  background: #f1f5ef;
+  border-left: 4px solid #174f3d;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.selected-service-card h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.selected-service-card p {
+  color: #777;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.booking-styles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.booking-style-card {
+  border: 1px solid #e0e5dc;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background: #fff;
+}
+
+.booking-style-card:hover {
+  border-color: #174f3d;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(23, 79, 61, 0.1);
+}
+
+.booking-style-card.active-style {
+  border: 2px solid #174f3d;
+  background: #f1f6f0;
+}
+
+.style-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.style-card-header h3 {
+  font-size: 17px;
+  margin: 0;
+}
+
+.style-card-header svg {
+  color: #174f3d;
+}
+
+.booking-style-card p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.5;
+  min-height: 40px;
+}
+
+.style-duration {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #777;
+  font-size: 13px;
+  margin: 15px 0;
+}
+
+.booking-style-card h4 {
+  color: #174f3d;
+  font-size: 20px;
+  margin: 12px 0;
+}
+
+.select-style-button {
+  width: 100%;
+  padding: 11px;
+  background: #fff;
+  color: #174f3d;
+  border: 1px solid #174f3d;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.select-style-button:hover,
+.active-style .select-style-button {
+  background: #174f3d;
+  color: #fff;
+}
+
+.booking-section label {
+  display: block;
+  font-weight: 600;
+  margin: 18px 0 8px;
+  color: #174f3d;
+}
+
+.booking-section select,
+.booking-section input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9dfd5;
+  border-radius: 7px;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+  outline: none;
+}
+
+.booking-section select:focus,
+.booking-section input:focus {
+  border-color: #174f3d;
+  box-shadow: 0 0 0 2px rgba(23, 79, 61, 0.1);
+}
+
+.booking-summary {
+  background: #edf3eb;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 25px;
+  border: 1px solid #dce8da;
+}
+
+.booking-summary h3 {
+  color: #174f3d;
+  margin-top: 0;
+}
+
+.booking-summary p {
+  color: #555;
+  margin: 10px 0;
+}
+
+.booking-summary h3:last-child {
+  border-top: 1px solid #d2dfd0;
+  padding-top: 15px;
+  margin-top: 15px;
+}
+
+.confirm-booking-button {
+  width: 100%;
+  padding: 15px;
+  background: #174f3d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.confirm-booking-button:hover {
+  background: #23664e;
+}
+
+.confirm-booking-button:disabled {
+  background: #9ba99f;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #c0392b;
+  background: #fdecea;
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+}
+
+.success-message {
+  color: #174f3d;
+  background: #e4f2e6;
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .booking-styles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-header h1 {
+    font-size: 25px;
+  }
+
+  .booking-section {
+    padding: 20px;
+  }
+}

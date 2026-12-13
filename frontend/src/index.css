@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --dark-green: #174f3d;
+  --cream: #f7f5ea;
+  --light-green: #e6ebdd;
+  --text-dark: #26352d;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--cream);
+  color: var(--text-dark);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+.page-container {
+  min-height: 100vh;
+  background-color: var(--cream);
+}
+
+.primary-btn {
+  background-color: var(--dark-green);
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background-color: #103c2e;
+}
+
+.form-control:focus {
+  border-color: var(--dark-green);
+  box-shadow: 0 0 0 0.2rem rgba(23, 79, 61, 0.15);
+}
